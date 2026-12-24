@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "model-drift-watch"
+version = "0.1.0"
+description = "Dependency-free feature drift monitoring with PSI, KS and CI exit gates"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+readme = "README.md"
+dependencies = []
+
+[project.scripts]
+model-drift-watch = "model_drift_watch.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["model_drift_watch*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

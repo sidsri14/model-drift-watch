@@ -1,0 +1,15 @@
+{
+  "bins": 5,
+  "min_sample": 10,
+  "thresholds": {
+    "psi": 0.2,
+    "ks": 0.2,
+    "missing_delta": 0.15
+  },
+  "features": {
+    "age": "numeric",
+    "plan": "categorical",
+    "spend": "numeric",
+    "country": "categorical"
+  }
+}
